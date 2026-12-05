@@ -1,49 +1,28 @@
-import type { Locale } from "next-intl"
+import { siteUrl } from "@/config"
 
 export function BreadcrumbSchema({
-	breadcrumbNames,
-	locale,
-	pathname,
+	homeName,
+	currentName,
+	currentUrl,
 }: {
-	breadcrumbNames: {
-		home: string
-		about: string
-		faq: string
-	}
-	locale: Locale
-	pathname: string
+	homeName: string
+	currentName: string
+	currentUrl: string
 }) {
-	const baseUrl = "https://www.faceartow.ch"
-	const segments = pathname.split("/").filter(Boolean)
-
-	// Remove locale from segments if present
-	const pathSegments = segments.filter((seg) => seg !== locale)
-
 	const breadcrumbs = [
 		{
 			"@type": "ListItem",
 			position: 1,
-			name: breadcrumbNames.home,
-			item: baseUrl,
+			name: homeName,
+			item: siteUrl,
+		},
+		{
+			"@type": "ListItem",
+			position: 2,
+			name: currentName,
+			item: currentUrl,
 		},
 	]
-
-	let currentPath = baseUrl
-	pathSegments.forEach((segment, index) => {
-		currentPath += `/${segment}`
-		// Map path segments to navigation names
-		const name =
-			segment === "about" || segment === "faq"
-				? breadcrumbNames[segment]
-				: segment
-
-		breadcrumbs.push({
-			"@type": "ListItem",
-			position: index + 2,
-			name,
-			item: currentPath,
-		})
-	})
 
 	const jsonLd = {
 		"@context": "https://schema.org",

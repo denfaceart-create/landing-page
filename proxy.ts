@@ -3,9 +3,6 @@ import createMiddleware from "next-intl/middleware"
 import { routing } from "@/i18n/routing"
 
 export default function proxy(request: NextRequest) {
-	const requestHeaders = new Headers(request.headers)
-
-	requestHeaders.set("x-current-path", request.nextUrl.pathname)
 	return createMiddleware(routing)(request)
 }
 

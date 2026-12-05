@@ -2,7 +2,7 @@
 	"Manifest": {
 		"name": "Face Art Obwalden",
 		"short_name": "Face Art",
-		"description": "Creative face painting for children's birthdays, celebrations, and events in Obwalden and Central Switzerland. Book Denise Winberger (Denise Aeschbacher) today.",
+		"description": "Face painting for birthdays and events across German-speaking Switzerland. Based in Sarnen, Obwalden; other Swiss locations available by arrangement.",
 		"keywords": "face painting, children's birthday, events, Obwalden, Face Art, face painter, denise winberger, denise aeschbacher",
 		"theme_color": "#d946ef",
 		"lang": "en",
@@ -34,8 +34,8 @@
 	},
 	"HomePage": {
 		"metadata": {
-			"title": "Face Painting Central Switzerland | Face Art Obwalden",
-			"description": "Face painting for birthdays, events, and celebrations in Central Switzerland. Friendly, creative designs for kids and families.",
+			"title": "Face Painting German-speaking Switzerland | Face Art Obwalden",
+			"description": "Face painting for birthdays and events across German-speaking Switzerland. Based in Sarnen, Obwalden; other Swiss locations available by arrangement.",
 			"keywords": [
 				"face painting",
 				"face painter",
@@ -48,8 +48,8 @@
 				"face art obwalden"
 			],
 			"openGraph": {
-				"title": "Face Painting Central Switzerland | Face Art Obwalden",
-				"description": "Face painting for birthdays, events, and celebrations in Central Switzerland",
+				"title": "Face Painting German-speaking Switzerland | Face Art Obwalden",
+				"description": "Face painting for birthdays and events across German-speaking Switzerland. Based in Sarnen, Obwalden; other Swiss locations available by arrangement.",
 				"images": [
 					{
 						"url": "/assets/face_art_ow_den_1200x1200.jpg",
@@ -58,24 +58,17 @@
 						"alt": "Face Art Obwalden - Face painting for children"
 					}
 				],
-				"locale": "en",
-				"type": "website",
-				"url": "https://www.faceartow.ch/en"
-			},
-			"alternates": {
-				"canonical": "https://www.faceartow.ch/en",
-				"languages": {
-					"de-DE": "https://www.faceartow.ch/"
-				}
+				"locale": "en_CH",
+				"type": "website"
 			}
 		},
-		"title": "Face Painting Obwalden",
+		"title": "Face Painting in German-speaking Switzerland",
 		"description": "Add colour and joy to your celebration with friendly and creative face painting.",
 		"hero": {
 			"badges": ["Denise Winberger", "Face Painting"],
 			"heroTitle1": "Face Art",
 			"heroTitle2": "Obwalden",
-			"heroSubtitle": "Face painting for children's birthdays, celebrations, and events",
+			"heroSubtitle": "Face painting for children's birthdays, family celebrations, and company events across German-speaking Switzerland. Based in Sarnen, Obwalden, with other Swiss locations available by arrangement.",
 			"ctaBook": "Book now",
 			"ctaBookAriaLabel": "Book now - navigate to contact form",
 			"ctaMyWork": "My Work",
@@ -126,7 +119,7 @@
 		},
 		"experience": {
 			"title": "Experience & Approach",
-			"content": "I’m based in Obwalden and paint at birthdays, family celebrations, and all kinds of events. I use high-quality, water-based, skin-safe paints that wash off easily. Whether it’s quick designs for many children or detailed artwork for a special moment, I always take my time and paint with care."
+			"content": "I’m based in Sarnen, Obwalden, and paint at birthdays, family celebrations, and events across German-speaking Switzerland. Other Swiss locations may be possible by arrangement. I use high-quality, water-based, skin-safe paints that wash off easily and always paint with care."
 		},
 		"services": {
 			"title": "What I Offer",
@@ -149,6 +142,10 @@
 		"title": "Frequently Asked Questions",
 		"subtitle": "Everything you need to know",
 		"questions": [
+			{
+				"question": "Which regions do you offer face painting in?",
+				"answer": "I’m based in Sarnen, Obwalden, and travel to events across German-speaking Switzerland – for example, Central Switzerland, the Zurich area, Aargau, Solothurn, and Eastern Switzerland, including St. Gallen. These are examples, not a fixed boundary. Other Swiss locations may be possible by arrangement. Simply send me your event location so we can discuss travel and availability."
+			},
 			{
 				"question": "What kind of paints do you use?",
 				"answer": "I use high-quality, water-based face paints made for skin. They are non-toxic, hypoallergenic, and wash off easily with soap and water."
@@ -237,15 +234,8 @@
 						"alt": "Face Art Obwalden - Face painting for children"
 					}
 				],
-				"locale": "en",
-				"type": "website",
-				"url": "https://www.faceartow.ch/en/accessibility"
-			},
-			"alternates": {
-				"canonical": "https://www.faceartow.ch/en/accessibility",
-				"languages": {
-					"de-DE": "https://www.faceartow.ch//accessibility"
-				}
+				"locale": "en_CH",
+				"type": "website"
 			}
 		},
 		"badge": "Accessibility",
@@ -315,15 +305,8 @@
 						"alt": "FaceArtOW - Face painting for children"
 					}
 				],
-				"locale": "en",
-				"type": "website",
-				"url": "https://www.faceartow.ch/en/terms-conditions"
-			},
-			"alternates": {
-				"canonical": "https://www.faceartow.ch/en/terms-conditions",
-				"languages": {
-					"de-DE": "https://www.faceartow.ch/agb"
-				}
+				"locale": "en_CH",
+				"type": "website"
 			}
 		},
 		"badge": "Terms & Conditions",

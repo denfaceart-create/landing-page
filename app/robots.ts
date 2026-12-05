@@ -1,4 +1,5 @@
 import type { MetadataRoute } from "next"
+import { siteUrl } from "@/config"
 
 export default function robots() {
 	return {
@@ -23,6 +24,6 @@ export default function robots() {
 				allow: "/",
 			},
 		],
-		sitemap: "https://www.faceartow.ch/sitemap.xml",
+		sitemap: `${siteUrl}/sitemap.xml`,
 	} satisfies MetadataRoute.Robots
 }

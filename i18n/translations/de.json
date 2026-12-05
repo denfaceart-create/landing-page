@@ -2,7 +2,7 @@
 	"Manifest": {
 		"name": "Face Art Obwalden",
 		"short_name": "Face Art",
-		"description": "Kreatives Schminken für Kindergeburtstage, Feiern und Veranstaltungen in Obwalden und der Zentralschweiz. Buchen Sie Denise Winberger (Denise Aeschbacher) noch heute.",
+		"description": "Kinderschminken für Geburtstage, Feste und Events in der Deutschschweiz. Zuhause in Sarnen, Obwalden, mit weiteren Einsatzorten in der Schweiz auf Anfrage.",
 		"keywords": "Gesichtsbemalung, Kindergeburtstag, Veranstaltungen, Obwalden, Face Art, Gesichtsmaler, denise winberger, denise aeschbacher",
 		"theme_color": "#d946ef",
 		"lang": "de",
@@ -36,8 +36,8 @@
 	},
 	"HomePage": {
 		"metadata": {
-			"title": "Kinderschminken Zentralschweiz | Face Art Obwalden",
-			"description": "Kinderschminken für Geburtstage, Veranstaltungen und Feiern in der Zentralschweiz. Freundliche, kreative Designs für Kinder und Familien.",
+			"title": "Kinderschminken Deutschschweiz | Face Art Obwalden",
+			"description": "Kinderschminken für Geburtstage, Feste und Events in der Deutschschweiz. Zuhause in Sarnen, Obwalden, mit weiteren Einsatzorten in der Schweiz auf Anfrage.",
 			"keywords": [
 				"kinderschminken",
 				"kinderschminkerin",
@@ -57,8 +57,8 @@
 				"face art obwalden"
 			],
 			"openGraph": {
-				"title": "Kinderschminken Zentralschweiz | Face Art Obwalden",
-				"description": "Kinderschminken für Geburtstage, Veranstaltungen und Feiern in der Zentralschweiz",
+				"title": "Kinderschminken Deutschschweiz | Face Art Obwalden",
+				"description": "Kinderschminken für Geburtstage, Feste und Events in der Deutschschweiz. Zuhause in Sarnen, Obwalden, mit weiteren Einsatzorten in der Schweiz auf Anfrage.",
 				"images": [
 					{
 						"url": "/assets/face_art_ow_den_1200x1200.jpg",
@@ -67,24 +67,17 @@
 						"alt": "Face Art Obwalden - Kinderschminken"
 					}
 				],
-				"locale": "de-DE",
-				"type": "website",
-				"url": "https://www.faceartow.ch"
-			},
-			"alternates": {
-				"canonical": "https://www.faceartow.ch",
-				"languages": {
-					"en": "https://www.faceartow.ch/en"
-				}
+				"locale": "de_CH",
+				"type": "website"
 			}
 		},
-		"title": "Kinderschminken Obwalden",
+		"title": "Kinderschminken in der Deutschschweiz",
 		"description": "Verleihen Sie Ihrer Feier mit freundlichem und kreativem Schminken Farbe und Freude.",
 		"hero": {
 			"badges": ["Denise Winberger", "Kinderschminken"],
 			"heroTitle1": "Face Art",
 			"heroTitle2": "Obwalden",
-			"heroSubtitle": "Kinderschminken für Kindergeburtstage, Feste und Veranstaltungen",
+			"heroSubtitle": "Kinderschminken für Kindergeburtstage, Familienfeste und Firmenveranstaltungen in der Deutschschweiz – zuhause in Sarnen, Obwalden. Weitere Einsatzorte in der Schweiz auf Anfrage.",
 			"ctaBook": "Jetzt buchen",
 			"ctaBookAriaLabel": "Jetzt buchen - zum Kontaktformular navigieren",
 			"ctaMyWork": "Meine Arbeit",
@@ -135,7 +128,7 @@
 		},
 		"experience": {
 			"title": "Erfahrung & Ansatz",
-			"content": "Ich wohne in Obwalden und schminke auf Geburtstagen, Familienfeiern und allen Arten von Veranstaltungen. Ich verwende hochwertige, wasserbasierte, hautverträgliche Farben, die sich leicht abwaschen lassen. Ob schnelle Motive für viele Kinder oder detaillierte Kunstwerke für einen besonderen Moment, ich nehme mir immer Zeit und male mit Sorgfalt."
+			"content": "Ich wohne in Sarnen, Obwalden, und schminke auf Geburtstagen, Familienfeiern und Veranstaltungen in der Deutschschweiz. Weitere Einsatzorte in der Schweiz sind auf Anfrage möglich. Ich verwende hochwertige, wasserbasierte, hautverträgliche Farben, die sich leicht abwaschen lassen, und male mit Sorgfalt."
 		},
 		"services": {
 			"title": "Was Ich Anbiete",
@@ -158,6 +151,10 @@
 		"title": "Häufig gestellte Fragen",
 		"subtitle": "Alles, was Sie wissen müssen",
 		"questions": [
+			{
+				"question": "In welchen Regionen bieten Sie Kinderschminken an?",
+				"answer": "Ich bin in Sarnen, Obwalden, zuhause und komme zu Ihrem Anlass in der Deutschschweiz – zum Beispiel in der Zentralschweiz, im Raum Zürich, im Aargau, in Solothurn und in der Ostschweiz, etwa in St. Gallen. Diese Regionen sind Beispiele, keine feste Grenze. Weitere Einsatzorte in der Schweiz sind auf Anfrage möglich. Teilen Sie mir einfach den Veranstaltungsort mit, damit wir Anreise und Verfügbarkeit besprechen können."
+			},
 			{
 				"question": "Welche Art von Farben verwenden Sie?",
 				"answer": "Ich verwende hochwertige, wasserbasierte Gesichtsfarben, die speziell für die Haut entwickelt wurden. Sie sind ungiftig, hypoallergen und lassen sich leicht mit Wasser und Seife abwaschen."
@@ -246,15 +243,8 @@
 						"alt": "Face Art Obwalden - Kinderschminken"
 					}
 				],
-				"locale": "de-DE",
-				"type": "website",
-				"url": "https://www.faceartow.ch/accessibility"
-			},
-			"alternates": {
-				"canonical": "https://www.faceartow.ch/accessibility",
-				"languages": {
-					"en": "https://www.faceartow.ch/en/accessibility"
-				}
+				"locale": "de_CH",
+				"type": "website"
 			}
 		},
 		"badge": "Barrierefreiheit",
@@ -324,15 +314,8 @@
 						"alt": "Face Art Obwalden - Kinderschminken"
 					}
 				],
-				"locale": "de-DE",
-				"type": "website",
-				"url": "https://www.faceartow.ch/agb"
-			},
-			"alternates": {
-				"canonical": "https://www.faceartow.ch/agb",
-				"languages": {
-					"en": "https://www.faceartow.ch/en/terms-conditions"
-				}
+				"locale": "de_CH",
+				"type": "website"
 			}
 		},
 		"badge": "AGB",

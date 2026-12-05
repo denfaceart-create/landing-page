@@ -11,6 +11,7 @@ import PageLayout from "@/components/page-layout"
 import { ScrollHandler } from "@/components/scroll-handler"
 import { routing } from "@/i18n/routing"
 import type messages from "@/i18n/translations/de.d.json"
+import { getLocalizedMetadataAlternates } from "@/lib/seo"
 
 const Gallery = dynamic(() =>
 	import("@/components/gallery").then((mod) => mod.Gallery),
@@ -36,6 +37,7 @@ export async function generateMetadata(
 		locale,
 		namespace: "HomePage",
 	})
+	const alternates = getLocalizedMetadataAlternates("/", locale)
 
 	return {
 		title: t("metadata.title"),
@@ -43,9 +45,12 @@ export async function generateMetadata(
 		keywords: t.raw(
 			"metadata.keywords",
 		) as (typeof messages)["HomePage"]["metadata"]["keywords"],
-		openGraph: t.raw(
-			"metadata.openGraph",
-		) as (typeof messages)["HomePage"]["metadata"]["openGraph"],
+		openGraph: {
+			...(t.raw(
+				"metadata.openGraph",
+			) as (typeof messages)["HomePage"]["metadata"]["openGraph"]),
+			url: alternates.canonical,
+		},
 		twitter: {
 			card: "summary_large_image",
 			title: t("metadata.title"),
@@ -53,9 +58,7 @@ export async function generateMetadata(
 			creator: "@faceartow",
 			site: "@faceartow",
 		},
-		alternates: t.raw(
-			"metadata.alternates",
-		) as (typeof messages)["HomePage"]["metadata"]["alternates"],
+		alternates,
 		robots: {
 			index: true,
 			follow: true,

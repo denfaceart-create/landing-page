@@ -2,11 +2,9 @@ import { Analytics } from "@vercel/analytics/next"
 import type { Metadata } from "next"
 import { DM_Sans, Playfair_Display } from "next/font/google"
 
-import { headers } from "next/headers"
 import { notFound } from "next/navigation"
 import { hasLocale, NextIntlClientProvider } from "next-intl"
 import { getTranslations } from "next-intl/server"
-import { BreadcrumbSchema } from "@/components/breadcrumb-schema"
 import { StructuredData } from "@/components/structured-data"
 import { ThemeProvider } from "@/components/theme-provider"
 import { Toaster } from "@/components/ui/sonner"
@@ -55,31 +53,18 @@ export default async function LocaleLayout({
 	const { locale } = await params
 	if (!hasLocale(routing.locales, locale)) notFound()
 
-	const t = await getTranslations({
-		locale,
-		namespace: "Navigation",
-	})
-
-	const headersList = await headers()
-	const pathname = headersList.get("x-current-path") ?? `/${locale}`
-
 	return (
-		<html lang={locale} suppressHydrationWarning data-scroll-behavior="smooth">
+		<html
+			lang={locale === "de" ? "de-CH" : "en-CH"}
+			suppressHydrationWarning
+			data-scroll-behavior="smooth"
+		>
 			<head>
 				<link rel="icon" href="/favicon.ico" sizes="any" />
 				<link rel="apple-touch-icon" href="/apple-icon.png" />
 				<link rel="llms-txt" href="/llms.txt" />
 				<meta name="author" content="Denise Winberger, Denise Aeschbacher" />
-				<StructuredData />
-				<BreadcrumbSchema
-					locale={locale}
-					pathname={pathname}
-					breadcrumbNames={{
-						home: t("home"),
-						about: t("about"),
-						faq: t("faq"),
-					}}
-				/>
+				<StructuredData locale={locale} />
 			</head>
 			<body
 				className={`${dmSans.variable} ${playfairDisplay.variable} font-sans antialiased`}

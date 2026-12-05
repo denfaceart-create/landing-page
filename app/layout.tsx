@@ -1,5 +1,5 @@
 import type { Metadata } from "next"
-import { host } from "@/config"
+import { siteUrl } from "@/config"
 
 export async function generateMetadata(
 	_props: Omit<LayoutProps<"/">, "children">,
@@ -8,7 +8,7 @@ export async function generateMetadata(
 		title: "Face Art Obwalden - Face Painting",
 		description:
 			"Transform your celebrations with stunning face painting. Professional, creative, and unforgettable.",
-		metadataBase: new URL(host),
+		metadataBase: new URL(siteUrl),
 		manifest: "/manifest.json",
 		appleWebApp: {
 			capable: true,
@@ -24,11 +24,11 @@ export async function generateMetadata(
 			title: "Face Art Obwalden - Face Painting",
 			description:
 				"Transform your celebrations with stunning face painting. Professional, creative, and unforgettable.",
-			url: host,
+			url: siteUrl,
 			siteName: "Face Art Obwalden",
 			images: [
 				{
-					url: `${host}/logo.png`,
+					url: `${siteUrl}/logo.png`,
 					width: 1024,
 					height: 1024,
 					alt: "Face Art Obwalden Logo",
@@ -42,7 +42,7 @@ export async function generateMetadata(
 			title: "Face Art Obwalden - Face Painting",
 			description:
 				"Transform your celebrations with stunning face painting. Professional, creative, and unforgettable.",
-			images: [`${host}/logo.png`],
+			images: [`${siteUrl}/logo.png`],
 		},
 	} satisfies Metadata
 }

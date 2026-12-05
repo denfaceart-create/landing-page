@@ -2,7 +2,7 @@
 	"Manifest": {
 		"name": "Face Art Obwaldä",
 		"short_name": "Face Art",
-		"description": "Gsichtsschminki-Dienstleistige für Kindergeburtstäg, Fäscht und Verastaltige in Obwaldä und i de Zentralschwiiz. Buech Denise Winberger (Denise Aeschbacher) hüt no.",
+		"description": "Gsichtsschminki für Geburtstäg, Fäscht und Events i de Dütschschwiiz. Deheim in Sarnen, Obwaldä, mit wiitere Isatzort i de Schwiiz uf Afrag.",
 		"keywords": "Gsichtsschminki, Kindergeburtstag, Verastaltige, Obwaldä, Face Art, professioneller Gsichtsschminker, denise winberger, denise aeschbacher",
 		"theme_color": "#d946ef",
 		"lang": "de-CH",
@@ -35,8 +35,8 @@
 	},
 	"HomePage": {
 		"metadata": {
-			"title": "Kinderschminken Zentralschwiiz | Kinderschminkerin",
-			"description": "Professionells Kinderschminke i de Zentralschwiiz für Geburtstäg, Events und Feste. Kreativi Designs wo Chind und Erwachseni begeistered. Jetzt bueche!",
+			"title": "Kinderschminken Deutschschweiz | Face Art Obwalden",
+			"description": "Gsichtsschminki für Geburtstäg, Fäscht und Events i de Dütschschwiiz. Deheim in Sarnen, Obwaldä, mit wiitere Isatzort i de Schwiiz uf Afrag.",
 			"keywords": [
 				"kinderschminken",
 				"kinderschminkerin",
@@ -50,8 +50,8 @@
 				"face art obwalden"
 			],
 			"openGraph": {
-				"title": "Kinderschminken Zentralschwiiz | Kinderschminkerin",
-				"description": "Professionells Kinderschminke für Geburtstäg, Events und Fäscht i de Zentralschwiiz",
+				"title": "Kinderschminken Deutschschweiz | Face Art Obwalden",
+				"description": "Gsichtsschminki für Geburtstäg, Fäscht und Events i de Dütschschwiiz. Deheim in Sarnen, Obwaldä, mit wiitere Isatzort i de Schwiiz uf Afrag.",
 				"images": [
 					{
 						"url": "/assets/face_art_ow_den_1200x1200.jpg",
@@ -60,25 +60,17 @@
 						"alt": "Face Art Obwalden - Gsichtsschminki für Chind"
 					}
 				],
-				"locale": "de-CH",
-				"type": "website",
-				"url": "https://www.faceartow.ch"
-			},
-			"alternates": {
-				"canonical": "https://www.faceartow.ch",
-				"languages": {
-					"en": "https://www.faceartow.ch/en",
-					"de-DE": "https://www.faceartow.ch/de"
-				}
+				"locale": "de_CH",
+				"type": "website"
 			}
 		},
-		"title": "Gsichtsschminki Obwaldä",
+		"title": "Gsichtsschminki i de Dütschschwiiz",
 		"description": "Verwandle dini Fiir mit wunderschönä Gsichtsschminki. Professionell, kreativ und unvergässlich.",
 		"hero": {
 			"badges": ["Denise Winberger", "Gsichtsschminki"],
 			"heroTitle1": "Face Art",
 			"heroTitle2": "Obwaldä",
-			"heroSubtitle": "Gsichtsschminke für Kindergeburtstäg, Fäscht und Verastaltige",
+			"heroSubtitle": "Gsichtsschminki für Kindergeburtstäg, Familiefäscht und Firmeverastaltige i de Dütschschwiiz – deheim in Sarnen, Obwaldä. Wiiteri Isatzort i de Schwiiz uf Afrag.",
 			"ctaBook": "Bueche jetzt",
 			"ctaBookAriaLabel": "Bueche jetzt - zum Kontaktformular navigiere",
 			"ctaMyWork": "Mini Arbet",
@@ -125,7 +117,7 @@
 		},
 		"experience": {
 			"title": "Erfahrig & Expertise",
-			"content": "Ich bi im wunderschöne Obwaldä deheim und spezialisiert druf, sicheri, luschtigi und unvergässlichi Gsichtsschminki-Erlebniss für Chinder z'schaffe. Ich verwänd nur hochwärtigi, ungiftigi und hypoallergeni Farbe, wo für empfindlichi Hut sicher sind. Mini Designs gönd vo eifache und schnelle für grossi Gruppe bis hi zu ufwändige Meischterwerch für bsonderi Aläss."
+			"content": "Ich bi in Sarnen, Obwaldä, deheim und schminke a Geburtstäg, Familiefäscht und Verastaltige i de Dütschschwiiz. Wiiteri Isatzort i de Schwiiz sind uf Afrag möglich. Ich verwänd nur hochwärtigi, ungiftigi und hypoallergeni Farbe, wo für empfindlichi Hut sicher sind. Mini Designs gönd vo eifache und schnelle für grossi Gruppe bis hi zu ufwändige Meischterwerch für bsonderi Aläss."
 		},
 		"services": {
 			"title": "Was Ich Abiet",
@@ -148,6 +140,10 @@
 		"title": "Hüüfig gstellti Frage",
 		"subtitle": "Alles was Sie über mini Gsichtsschminki-Dienstleistige wüsse müend",
 		"questions": [
+			{
+				"question": "I welne Regione bietisch Gsichtsschminki ah?",
+				"answer": "Ich bi in Sarnen, Obwaldä, deheim und chum zu dim Alass i de Dütschschwiiz – zum Biispiel i de Zentralschwiiz, im Ruum Zürich, im Aargau, in Solothurn und i de Ostschwiiz, etwa in St. Gallen. Die Regione sind Biispiel, kei feschti Gränze. Wiiteri Isatzort i de Schwiiz sind uf Afrag möglich. Teil mir eifach de Verastaltigsort mit, damit mir d'Areis und d'Verfügbarkeit chönd bespreche."
+			},
 			{
 				"question": "Weli Art vo Farbe verwändisch?",
 				"answer": "Ich verwänd usschliesslich hochwärtigi, ungiftigi, wasserbasierti Gsichtsfarbe, wo speziell für d'Awändig uf dr Hut entwicklet worde sind. Alli Farbe sind hypoallergen und sicher für Chinder mit empfindlicher Hut. Sie lönd sich liecht mit Seife und Wasser abwasche."
@@ -236,16 +232,8 @@
 						"alt": "Face Art Obwalden - Gsichtsschminki für Chind"
 					}
 				],
-				"locale": "de-CH",
-				"type": "website",
-				"url": "https://www.faceartow.ch/accessibility"
-			},
-			"alternates": {
-				"canonical": "https://www.faceartow.ch/accessibility",
-				"languages": {
-					"en": "https://www.faceartow.ch/en/accessibility",
-					"de-DE": "https://www.faceartow.ch/de/accessibility"
-				}
+				"locale": "de_CH",
+				"type": "website"
 			}
 		},
 		"badge": "Barrierefreiheit",

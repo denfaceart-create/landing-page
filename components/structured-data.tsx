@@ -1,16 +1,17 @@
-import { myEmailAddress, phoneNumber } from "@/config"
+import type { Locale } from "next-intl"
+import { myEmailAddress, phoneNumber, siteUrl } from "@/config"
 
-export function StructuredData() {
+export function StructuredData({ locale }: { locale: Locale }) {
 	const denise = {
 		"@type": "Person",
-		"@id": "https://www.faceartow.ch/#denise-winberger",
+		"@id": `${siteUrl}/#denise-winberger`,
 		name: "Denise Winberger",
 		alternateName: ["Denise Aeschbacher", "Denise Winberger-Aeschbacher"],
 		givenName: "Denise",
 		familyName: "Winberger",
 		jobTitle: "Face Painter",
 		worksFor: {
-			"@id": "https://www.faceartow.ch",
+			"@id": siteUrl,
 		},
 		sameAs: ["https://www.instagram.com/faceartow"],
 	}
@@ -20,15 +21,15 @@ export function StructuredData() {
 		"@type": ["Organization", "LocalBusiness"],
 		name: "Face Art Obwalden",
 		alternateName: "Face Art Obwalden",
-		image: "https://www.faceartow.ch/logo.png",
+		image: `${siteUrl}/logo.png`,
 		logo: {
 			"@type": "ImageObject",
-			url: "https://www.faceartow.ch/logo.png",
+			url: `${siteUrl}/logo.png`,
 			width: 1024,
 			height: 1024,
 		},
-		"@id": "https://www.faceartow.ch",
-		url: "https://www.faceartow.ch",
+		"@id": siteUrl,
+		url: siteUrl,
 		telephone: phoneNumber,
 		email: myEmailAddress,
 		priceRange: "$$",
@@ -41,19 +42,18 @@ export function StructuredData() {
 			addressCountry: "CH",
 		},
 		areaServed: [
-			{ "@type": "Place", name: "Obwalden, Switzerland" },
-			{ "@type": "Place", name: "Central Switzerland" },
-			{ "@type": "Place", name: "Switzerland" },
-			{ "@type": "Place", name: "Obwalden, Schweiz" },
-			{ "@type": "Place", name: "Zentral Schweiz" },
-			{ "@type": "Place", name: "Schweiz" },
+			{ "@type": "AdministrativeArea", name: "Central Switzerland" },
+			{ "@type": "Place", name: "German-speaking Switzerland" },
+			{ "@type": "Country", name: "Switzerland" },
 		],
 		sameAs: [
 			"https://www.instagram.com/faceartow",
 			// Add additional social media URLs
 		],
 		description:
-			"Professional face painting services for events, parties, and celebrations in Obwalden and Central Switzerland. Creative, safe, and unforgettable designs for kids and families.",
+			locale === "de"
+				? "Professionelles Kinderschminken für Geburtstage, Feste und Events in der Deutschschweiz. Zuhause in Sarnen, Obwalden, mit weiteren Einsatzorten in der Schweiz auf Anfrage."
+				: "Professional face painting for birthdays, celebrations, and events across German-speaking Switzerland. Based in Sarnen, Obwalden, with other Swiss locations available by arrangement.",
 	}
 
 	return (
