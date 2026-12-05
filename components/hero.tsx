@@ -48,7 +48,7 @@ export function Hero() {
 										className={`inline-flex items-center gap-2 rounded-full border px-3.5 py-1.5 text-sm font-medium backdrop-blur-sm ${
 											i === 0
 												? "border-primary/30 bg-primary/10 text-primary shadow-primary/5 shadow-sm"
-												: "border-border/70 bg-background/70 text-muted-foreground"
+												: "border-secondary/30 bg-secondary/10 text-secondary shadow-secondary/5 shadow-sm"
 										}`}
 									>
 										<span

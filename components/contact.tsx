@@ -1,10 +1,11 @@
 "use client"
 
 import { zodResolver } from "@hookform/resolvers/zod"
-import { Mail, MapPin, Phone } from "lucide-react"
+import { Mail, MapPin, Phone, UserRound } from "lucide-react"
 import { type Locale, useLocale, useTranslations } from "next-intl"
 import { useMemo } from "react"
 import { useForm } from "react-hook-form"
+import { formatPhoneNumberIntl } from "react-phone-number-input"
 import deLabels from "react-phone-number-input/locale/de"
 import enLabels from "react-phone-number-input/locale/en"
 import { toast } from "sonner"
@@ -21,7 +22,7 @@ import {
 import { Input } from "@/components/ui/input"
 import { PhoneInput } from "@/components/ui/phone-input"
 import { Textarea } from "@/components/ui/textarea"
-import { location, myEmailAddress, phoneNumber } from "@/config"
+import { location, myEmailAddress, myName, phoneNumber } from "@/config"
 import { Spinner } from "./ui/spinner"
 
 const messageMinLength = 10
@@ -46,6 +47,14 @@ const defaultValues = {
 
 const contactDetails = [
 	{
+		icon: UserRound,
+		colorClass: "bg-primary/10 text-primary",
+		hoverClass: null,
+		key: "name" as const,
+		href: null,
+		value: myName,
+	},
+	{
 		icon: Mail,
 		colorClass: "bg-primary/10 text-primary",
 		hoverClass: "hover:text-primary",
@@ -59,7 +68,7 @@ const contactDetails = [
 		hoverClass: "hover:text-accent",
 		key: "phone" as const,
 		href: `tel:${phoneNumber}`,
-		value: phoneNumber,
+		value: formatPhoneNumberIntl(phoneNumber),
 	},
 	{
 		icon: MapPin,

@@ -65,7 +65,7 @@
 		"title": "Face Painting in German-speaking Switzerland",
 		"description": "Add colour and joy to your celebration with friendly and creative face painting.",
 		"hero": {
-			"badges": ["Denise Winberger", "Face Painting"],
+			"badges": ["Face Painting", "Denise Winberger-Aeschbacher"],
 			"heroTitle1": "Face Art",
 			"heroTitle2": "Obwalden",
 			"heroSubtitle": "Face painting for children's birthdays, family celebrations, and company events across German-speaking Switzerland. Based in Sarnen, Obwalden, with other Swiss locations available by arrangement.",
@@ -104,6 +104,7 @@
 		},
 		"contactInfo": {
 			"title": "Contact Information",
+			"name": "My Name",
 			"email": "Email",
 			"phone": "Phone",
 			"location": "Location"

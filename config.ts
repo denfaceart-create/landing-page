@@ -1,4 +1,5 @@
 export const siteUrl = "https://www.faceartow.ch"
+export const myName = "Denise Winberger-Aeschbacher"
 export const myEmailAddress = "faceartow@gmail.com"
 export const debugEmailAddress = "den.face.art@gmail.com"
 export const phoneNumber = "+41796736445"

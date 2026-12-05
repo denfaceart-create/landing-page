@@ -74,7 +74,7 @@
 		"title": "Kinderschminken in der Deutschschweiz",
 		"description": "Verleihen Sie Ihrer Feier mit freundlichem und kreativem Schminken Farbe und Freude.",
 		"hero": {
-			"badges": ["Denise Winberger", "Kinderschminken"],
+			"badges": ["Kinderschminken", "Denise Winberger-Aeschbacher"],
 			"heroTitle1": "Face Art",
 			"heroTitle2": "Obwalden",
 			"heroSubtitle": "Kinderschminken für Kindergeburtstage, Familienfeste und Firmenveranstaltungen in der Deutschschweiz – zuhause in Sarnen, Obwalden. Weitere Einsatzorte in der Schweiz auf Anfrage.",
@@ -113,6 +113,7 @@
 		},
 		"contactInfo": {
 			"title": "Kontaktinformationen",
+			"name": "Mein Name",
 			"email": "E-Mail",
 			"phone": "Telefon",
 			"location": "Ort"

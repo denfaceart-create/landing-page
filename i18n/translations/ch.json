@@ -67,7 +67,7 @@
 		"title": "Gsichtsschminki i de Dütschschwiiz",
 		"description": "Verwandle dini Fiir mit wunderschönä Gsichtsschminki. Professionell, kreativ und unvergässlich.",
 		"hero": {
-			"badges": ["Denise Winberger", "Gsichtsschminki"],
+			"badges": ["Gsichtsschminki", "Denise Winberger-Aeschbacher"],
 			"heroTitle1": "Face Art",
 			"heroTitle2": "Obwaldä",
 			"heroSubtitle": "Gsichtsschminki für Kindergeburtstäg, Familiefäscht und Firmeverastaltige i de Dütschschwiiz – deheim in Sarnen, Obwaldä. Wiiteri Isatzort i de Schwiiz uf Afrag.",
@@ -102,6 +102,7 @@
 		},
 		"contactInfo": {
 			"title": "Kontaktinformatione",
+			"name": "Mi Name",
 			"email": "E-Mail",
 			"phone": "Telefon",
 			"location": "Ort"
