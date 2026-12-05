@@ -5,6 +5,7 @@ import type { Transition } from "motion/react"
 import { motion } from "motion/react"
 import { useTranslations } from "next-intl"
 import { Button } from "@/components/ui/button"
+import type messages from "@/i18n/translations/de.json"
 import { scrollToSection } from "@/lib/utils"
 
 const easeOut: Transition = { duration: 0.7, ease: "easeOut" }
@@ -17,6 +18,10 @@ const fadeUp = (delay: number) => ({
 
 export function Hero() {
 	const t = useTranslations("HomePage.hero")
+
+	const badges = t.raw(
+		"badges",
+	) as (typeof messages)["HomePage"]["hero"]["badges"]
 
 	return (
 		<section
@@ -36,15 +41,27 @@ export function Hero() {
 			<div className="relative z-10 container mx-auto px-4 py-16 min-[375px]:px-6 md:py-24 lg:py-32">
 				<div className="grid items-center gap-8 min-[375px]:gap-12 lg:grid-cols-[1.2fr_1fr] lg:gap-20">
 					<div className="order-2 flex flex-col items-start gap-6 lg:order-1">
-						<motion.div {...fadeUp(0)}>
-							<span className="border-primary/30 bg-primary/10 text-primary inline-flex items-center gap-2 rounded-full border px-4 py-1.5 text-sm font-medium">
-								<span
-									className="bg-primary h-1.5 w-1.5 rounded-full"
-									aria-hidden="true"
-								/>
-								{t("badge")}
-							</span>
-						</motion.div>
+						<div className="flex flex-wrap gap-2.5">
+							{badges.map((badge, i) => (
+								<motion.div key={badge} {...fadeUp(i * 0.06)}>
+									<span
+										className={`inline-flex items-center gap-2 rounded-full border px-3.5 py-1.5 text-sm font-medium backdrop-blur-sm ${
+											i === 0
+												? "border-primary/30 bg-primary/10 text-primary shadow-primary/5 shadow-sm"
+												: "border-border/70 bg-background/70 text-muted-foreground"
+										}`}
+									>
+										<span
+											className={`h-1.5 w-1.5 rounded-full ${
+												i === 0 ? "bg-primary" : "bg-secondary"
+											}`}
+											aria-hidden="true"
+										/>
+										{badge}
+									</span>
+								</motion.div>
+							))}
+						</div>
 
 						<motion.h1
 							{...fadeUp(0.1)}

@@ -75,7 +75,7 @@
 		"title": "Gsichtsschminki Obwaldä",
 		"description": "Verwandle dini Fiir mit wunderschönä Gsichtsschminki. Professionell, kreativ und unvergässlich.",
 		"hero": {
-			"badge": "Gsichtsschminki",
+			"badges": ["Denise Winberger", "Gsichtsschminki"],
 			"heroTitle1": "Face Art",
 			"heroTitle2": "Obwaldä",
 			"heroSubtitle": "Gsichtsschminke für Kindergeburtstäg, Fäscht und Verastaltige",

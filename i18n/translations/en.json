@@ -72,7 +72,7 @@
 		"title": "Face Painting Obwalden",
 		"description": "Add colour and joy to your celebration with friendly and creative face painting.",
 		"hero": {
-			"badge": "Face Painting",
+			"badges": ["Denise Winberger", "Face Painting"],
 			"heroTitle1": "Face Art",
 			"heroTitle2": "Obwalden",
 			"heroSubtitle": "Face painting for children's birthdays, celebrations, and events",

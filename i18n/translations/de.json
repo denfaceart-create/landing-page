@@ -81,7 +81,7 @@
 		"title": "Kinderschminken Obwalden",
 		"description": "Verleihen Sie Ihrer Feier mit freundlichem und kreativem Schminken Farbe und Freude.",
 		"hero": {
-			"badge": "Kinderschminken",
+			"badges": ["Denise Winberger", "Kinderschminken"],
 			"heroTitle1": "Face Art",
 			"heroTitle2": "Obwalden",
 			"heroSubtitle": "Kinderschminken für Kindergeburtstage, Feste und Veranstaltungen",
