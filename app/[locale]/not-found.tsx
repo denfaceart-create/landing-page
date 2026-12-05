@@ -13,27 +13,27 @@ export default function NotFoundPage() {
 	const navigation = useRouter()
 	return (
 		<PageLayout className="flex flex-col">
-			<section className="mt-24 mb-12 flex flex-1 items-center justify-center bg-background">
-				<Card className="w-full max-w-2xl border-primary/20 bg-card p-8 text-center shadow-lg md:p-12">
+			<section className="bg-background mt-24 mb-12 flex flex-1 items-center justify-center">
+				<Card className="border-primary/20 bg-card w-full max-w-2xl p-8 text-center shadow-lg md:p-12">
 					<div className="mb-6 flex justify-center">
 						<div className="relative">
 							<AlertCircle
-								className="h-24 w-24 text-primary"
+								className="text-primary h-24 w-24"
 								strokeWidth={1.5}
 							/>
-							<div className="absolute top-0 right-0 h-6 w-6 animate-ping rounded-full bg-primary opacity-75" />
+							<div className="bg-primary absolute top-0 right-0 h-6 w-6 animate-ping rounded-full opacity-75" />
 						</div>
 					</div>
 
-					<h1 className="mb-4 font-bold text-6xl text-primary md:text-7xl">
+					<h1 className="text-primary mb-4 text-6xl font-bold md:text-7xl">
 						404
 					</h1>
 
-					<h2 className="mb-4 text-balance font-bold text-3xl text-foreground md:text-4xl">
+					<h2 className="text-foreground mb-4 text-3xl font-bold text-balance md:text-4xl">
 						{t("title")}
 					</h2>
 
-					<p className="mb-8 text-pretty text-foreground/70 text-lg leading-relaxed md:text-xl">
+					<p className="text-foreground/70 mb-8 text-lg leading-relaxed text-pretty md:text-xl">
 						{t("description")}
 					</p>
 
@@ -41,7 +41,7 @@ export default function NotFoundPage() {
 						<Button
 							asChild
 							size="lg"
-							className="bg-primary text-primary-foreground transition-colors hover:bg-primary/90"
+							className="bg-primary text-primary-foreground hover:bg-primary/90 transition-colors"
 						>
 							<Link href="/">
 								<Home className="mr-2 h-5 w-5" />
@@ -51,7 +51,7 @@ export default function NotFoundPage() {
 						<Button
 							size="lg"
 							variant="outline"
-							className="cursor-pointer border-primary/30 bg-transparent text-foreground transition-colors hover:bg-primary/5 hover:text-foreground"
+							className="border-primary/30 text-foreground hover:bg-primary/5 hover:text-foreground cursor-pointer bg-transparent transition-colors"
 							onClick={() => navigation.back()}
 						>
 							<ArrowLeft className="mr-2 h-5 w-5" />
@@ -59,7 +59,7 @@ export default function NotFoundPage() {
 						</Button>
 					</div>
 
-					<div className="mt-12 border-primary/10 border-t pt-8">
+					<div className="border-primary/10 mt-12 border-t pt-8">
 						<p className="text-foreground/50 text-sm">{t("errorCode")}</p>
 					</div>
 				</Card>

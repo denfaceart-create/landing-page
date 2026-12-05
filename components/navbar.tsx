@@ -26,11 +26,11 @@ function ThemeToggle() {
 		<button
 			type="button"
 			aria-label="Toggle dark mode"
-			className="flex h-9 w-9 cursor-pointer items-center justify-center rounded-full text-foreground/70 transition-colors hover:bg-primary/10 hover:text-primary"
+			className="text-foreground/70 hover:bg-primary/10 hover:text-primary flex h-9 w-9 cursor-pointer items-center justify-center rounded-full transition-colors"
 			onClick={() => setTheme(theme === "dark" ? "light" : "dark")}
 		>
-			<Sun className="h-4 w-4 rotate-0 scale-100 transition-all dark:-rotate-90 dark:scale-0" />
-			<Moon className="absolute h-4 w-4 rotate-90 scale-0 transition-all dark:rotate-0 dark:scale-100" />
+			<Sun className="h-4 w-4 scale-100 rotate-0 transition-all dark:scale-0 dark:-rotate-90" />
+			<Moon className="absolute h-4 w-4 scale-0 rotate-90 transition-all dark:scale-100 dark:rotate-0" />
 		</button>
 	)
 }
@@ -61,7 +61,7 @@ export const Navbar = ({ className }: { className?: string }) => {
 		<header>
 			<a
 				href="#main-content"
-				className="sr-only focus:not-sr-only focus:fixed focus:top-4 focus:left-4 focus:z-50 focus:rounded-full focus:bg-primary focus:px-4 focus:py-2 focus:font-semibold focus:text-primary-foreground focus:shadow-lg"
+				className="focus:bg-primary focus:text-primary-foreground sr-only focus:not-sr-only focus:fixed focus:top-4 focus:left-4 focus:z-50 focus:rounded-full focus:px-4 focus:py-2 focus:font-semibold focus:shadow-lg"
 			>
 				{t("Navigation.skipToContent")}
 			</a>
@@ -69,14 +69,14 @@ export const Navbar = ({ className }: { className?: string }) => {
 			<nav
 				aria-label={t("Navigation.mainNavigationAriaLabel")}
 				className={cn(
-					"fixed inset-x-0 top-0 z-15 mx-auto flex h-14 w-full items-center justify-between border border-border/50 bg-background/70 px-4 pt-6 pb-4 shadow-lg backdrop-blur-md md:px-6",
+					"border-border/50 bg-background/70 fixed inset-x-0 top-0 z-15 mx-auto flex h-14 w-full items-center justify-between border px-4 pt-6 pb-4 shadow-lg backdrop-blur-md md:px-6",
 					className,
 				)}
 			>
 				<button
 					type="button"
 					onClick={() => handleNavClick("hero")}
-					className="font-bold font-display text-lg text-primary tracking-tight transition-opacity hover:opacity-80"
+					className="font-display text-primary text-lg font-bold tracking-tight transition-opacity hover:opacity-80"
 					aria-label="Go to top"
 				>
 					Face Art OW
@@ -92,7 +92,7 @@ export const Navbar = ({ className }: { className?: string }) => {
 									onClick={() => handleNavClick(item.sectionId)}
 									aria-current={isActive ? "true" : undefined}
 									className={cn(
-										"relative rounded-full px-3 py-1.5 font-medium text-sm transition-colors",
+										"relative rounded-full px-3 py-1.5 text-sm font-medium transition-colors",
 										isActive
 											? "text-primary"
 											: "text-foreground/70 hover:bg-primary/10 hover:text-primary",
@@ -102,7 +102,7 @@ export const Navbar = ({ className }: { className?: string }) => {
 									{isActive && (
 										<motion.span
 											layoutId="nav-active-indicator"
-											className="absolute inset-x-2 -bottom-0.5 h-0.5 rounded-full bg-primary"
+											className="bg-primary absolute inset-x-2 -bottom-0.5 h-0.5 rounded-full"
 											transition={{
 												type: "spring",
 												stiffness: 380,
@@ -117,7 +117,7 @@ export const Navbar = ({ className }: { className?: string }) => {
 					<li>
 						<Link
 							href="/terms-conditions"
-							className="rounded-full px-3 py-1.5 font-medium text-foreground/70 text-sm transition-colors hover:bg-primary/10 hover:text-primary"
+							className="text-foreground/70 hover:bg-primary/10 hover:text-primary rounded-full px-3 py-1.5 text-sm font-medium transition-colors"
 						>
 							{t("Navigation.termsConditions")}
 						</Link>
@@ -131,7 +131,7 @@ export const Navbar = ({ className }: { className?: string }) => {
 						<DropdownMenuTrigger asChild>
 							<button
 								type="button"
-								className="flex h-9 w-9 cursor-pointer items-center justify-center rounded-full text-foreground/70 transition-colors hover:bg-primary/10 hover:text-primary"
+								className="text-foreground/70 hover:bg-primary/10 hover:text-primary flex h-9 w-9 cursor-pointer items-center justify-center rounded-full transition-colors"
 								tabIndex={0}
 								aria-label={t("LocaleSwitcher.label")}
 							>
@@ -147,7 +147,7 @@ export const Navbar = ({ className }: { className?: string }) => {
 									<DropdownMenuItem
 										key={locale}
 										onClick={() => onSelectChange(locale)}
-										className={`my-1.5 h-8 cursor-pointer rounded-full px-3 font-medium text-xs ${
+										className={`my-1.5 h-8 cursor-pointer rounded-full px-3 text-xs font-medium ${
 											selected
 												? "bg-primary text-primary-foreground"
 												: "hover:bg-muted"
@@ -166,7 +166,7 @@ export const Navbar = ({ className }: { className?: string }) => {
 
 					<button
 						type="button"
-						className="flex h-9 w-9 cursor-pointer items-center justify-center rounded-full text-foreground/70 transition-colors hover:bg-primary/10 hover:text-primary md:hidden"
+						className="text-foreground/70 hover:bg-primary/10 hover:text-primary flex h-9 w-9 cursor-pointer items-center justify-center rounded-full transition-colors md:hidden"
 						onClick={() => setMobileMenuOpen(!mobileMenuOpen)}
 						aria-label="Toggle menu"
 						aria-expanded={mobileMenuOpen}
@@ -187,7 +187,7 @@ export const Navbar = ({ className }: { className?: string }) => {
 						animate={{ opacity: 1, x: 0 }}
 						exit={{ opacity: 0, x: "-100%" }}
 						transition={{ duration: 0.3 }}
-						className="fixed inset-y-0 left-0 z-20 w-72 bg-background/95 shadow-xl backdrop-blur-md md:hidden"
+						className="bg-background/95 fixed inset-y-0 left-0 z-20 w-72 shadow-xl backdrop-blur-md md:hidden"
 					>
 						<div className="flex h-full flex-col p-6 pt-24">
 							<nav aria-label={t("Navigation.mobileNavigationAriaLabel")}>
@@ -201,7 +201,7 @@ export const Navbar = ({ className }: { className?: string }) => {
 													onClick={() => handleNavClick(item.sectionId)}
 													aria-current={isActive ? "true" : undefined}
 													className={cn(
-														"block w-full rounded-xl px-4 py-3 text-left font-medium text-lg transition-colors",
+														"block w-full rounded-xl px-4 py-3 text-left text-lg font-medium transition-colors",
 														isActive
 															? "bg-primary/10 text-primary"
 															: "hover:bg-primary/10 hover:text-primary",
@@ -215,13 +215,13 @@ export const Navbar = ({ className }: { className?: string }) => {
 								</ul>
 							</nav>
 
-							<div className="mt-6 border-border/50 border-t pt-6">
+							<div className="border-border/50 mt-6 border-t pt-6">
 								<nav>
 									<ul className="space-y-2">
 										<li>
 											<Link
 												href="/terms-conditions"
-												className="block rounded-xl px-4 py-3 transition-colors hover:bg-primary/10 hover:text-primary"
+												className="hover:bg-primary/10 hover:text-primary block rounded-xl px-4 py-3 transition-colors"
 												onClick={() => setMobileMenuOpen(false)}
 											>
 												{t("Navigation.termsConditions")}
@@ -230,7 +230,7 @@ export const Navbar = ({ className }: { className?: string }) => {
 										<li>
 											<Link
 												href="/accessibility"
-												className="block rounded-xl px-4 py-3 transition-colors hover:bg-primary/10 hover:text-primary"
+												className="hover:bg-primary/10 hover:text-primary block rounded-xl px-4 py-3 transition-colors"
 												onClick={() => setMobileMenuOpen(false)}
 											>
 												{t("Navigation.accessibility")}

@@ -21,7 +21,7 @@ function FAQItem({ question, answer, index }: FAQItemProps) {
 	return (
 		<div
 			className={cn(
-				"rounded-2xl border border-border/50 bg-card/50 transition-all duration-700",
+				"border-border/50 bg-card/50 rounded-2xl border transition-all duration-700",
 				isOpen && "border-primary/30 bg-primary/3",
 			)}
 		>
@@ -31,13 +31,13 @@ function FAQItem({ question, answer, index }: FAQItemProps) {
 				aria-expanded={isOpen}
 				aria-controls={panelId}
 				onClick={toggleOpen}
-				className="flex w-full cursor-pointer items-center justify-between gap-4 px-6 py-5 text-left focus:outline-none focus-visible:ring-2 focus-visible:ring-ring focus-visible:ring-offset-2"
+				className="focus-visible:ring-ring flex w-full cursor-pointer items-center justify-between gap-4 px-6 py-5 text-left focus:outline-none focus-visible:ring-2 focus-visible:ring-offset-2"
 			>
-				<span className="font-medium text-foreground">{question}</span>
+				<span className="text-foreground font-medium">{question}</span>
 				<ChevronDown
 					className={cn(
-						"h-5 w-5 shrink-0 text-muted-foreground transition-transform duration-300",
-						isOpen && "rotate-180 text-primary",
+						"text-muted-foreground h-5 w-5 shrink-0 transition-transform duration-300",
+						isOpen && "text-primary rotate-180",
 					)}
 					aria-hidden="true"
 				/>
@@ -73,15 +73,15 @@ export function FAQ() {
 		>
 			<div className="container mx-auto px-4">
 				<div className="mx-auto mb-16 max-w-3xl text-center">
-					<div className="fade-in-element mb-4 inline-flex translate-y-4 items-center gap-2 rounded-full border border-primary/30 bg-primary/8 px-4 py-1.5 opacity-0 transition-all duration-700">
-						<span className="font-medium text-primary text-sm">
+					<div className="fade-in-element border-primary/30 bg-primary/8 mb-4 inline-flex translate-y-4 items-center gap-2 rounded-full border px-4 py-1.5 opacity-0 transition-all duration-700">
+						<span className="text-primary text-sm font-medium">
 							{t("badge")}
 						</span>
 					</div>
-					<h2 className="fade-in-element translate-y-4 text-balance font-bold font-display text-4xl tracking-tight opacity-0 transition-all delay-100 duration-700 md:text-5xl lg:text-6xl">
+					<h2 className="fade-in-element font-display translate-y-4 text-4xl font-bold tracking-tight text-balance opacity-0 transition-all delay-100 duration-700 md:text-5xl lg:text-6xl">
 						{t("title")}
 					</h2>
-					<p className="fade-in-element mt-4 translate-y-4 text-balance text-lg text-muted-foreground opacity-0 transition-all delay-200 duration-700">
+					<p className="fade-in-element text-muted-foreground mt-4 translate-y-4 text-lg text-balance opacity-0 transition-all delay-200 duration-700">
 						{t("subtitle")}
 					</p>
 				</div>

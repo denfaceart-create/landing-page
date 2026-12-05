@@ -20,23 +20,23 @@ export default function ErrorPage({ error, reset }: Props) {
 	}, [error])
 
 	return (
-		<section className="flex min-h-screen items-center justify-center bg-background p-4">
-			<Card className="w-full max-w-2xl border-primary/20 bg-card p-8 text-center shadow-lg md:p-12">
+		<section className="bg-background flex min-h-screen items-center justify-center p-4">
+			<Card className="border-primary/20 bg-card w-full max-w-2xl p-8 text-center shadow-lg md:p-12">
 				<div className="mb-6 flex justify-center">
 					<div className="relative">
 						<AlertTriangle
-							className="h-24 w-24 text-primary"
+							className="text-primary h-24 w-24"
 							strokeWidth={1.5}
 						/>
-						<div className="absolute top-0 right-0 h-6 w-6 animate-pulse rounded-full bg-primary" />
+						<div className="bg-primary absolute top-0 right-0 h-6 w-6 animate-pulse rounded-full" />
 					</div>
 				</div>
 
-				<h1 className="mb-4 text-balance font-bold text-4xl text-foreground md:text-5xl">
+				<h1 className="text-foreground mb-4 text-4xl font-bold text-balance md:text-5xl">
 					{t("title")}
 				</h1>
 
-				<p className="mb-8 text-pretty text-foreground/70 text-lg leading-relaxed md:text-xl">
+				<p className="text-foreground/70 mb-8 text-lg leading-relaxed text-pretty md:text-xl">
 					{t("description")}
 				</p>
 
@@ -44,7 +44,7 @@ export default function ErrorPage({ error, reset }: Props) {
 					<Button
 						onClick={() => reset()}
 						size="lg"
-						className="bg-primary text-primary-foreground transition-colors hover:bg-primary/90"
+						className="bg-primary text-primary-foreground hover:bg-primary/90 transition-colors"
 					>
 						<RefreshCw className="mr-2 h-5 w-5" />
 						{t("retry")}
@@ -53,7 +53,7 @@ export default function ErrorPage({ error, reset }: Props) {
 						asChild
 						size="lg"
 						variant="outline"
-						className="border-primary/30 bg-transparent text-foreground transition-colors hover:bg-primary/10"
+						className="border-primary/30 text-foreground hover:bg-primary/10 bg-transparent transition-colors"
 					>
 						<Link href="/">
 							<Home className="mr-2 h-5 w-5" />
@@ -63,7 +63,7 @@ export default function ErrorPage({ error, reset }: Props) {
 				</div>
 
 				{error.digest && (
-					<div className="mt-12 border-primary/10 border-t pt-8">
+					<div className="border-primary/10 mt-12 border-t pt-8">
 						<p className="text-foreground/50 text-sm">
 							{t("errorId", { errorId: error.digest })}
 						</p>

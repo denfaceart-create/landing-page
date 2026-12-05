@@ -26,48 +26,48 @@ export function Footer() {
 	const currentYear = new Date().getFullYear()
 
 	return (
-		<footer className="border-border/50 border-t bg-card/30">
+		<footer className="border-border/50 bg-card/30 border-t">
 			<div className="container mx-auto px-4 py-12 sm:px-6 lg:px-8">
 				<div className="mb-10 flex flex-col items-start justify-between gap-8 sm:flex-row sm:items-center">
 					<button
 						type="button"
 						onClick={() => scrollToSection("hero", NAV_OFFSET)}
-						className="font-bold font-display text-2xl text-primary transition-opacity hover:opacity-80"
+						className="font-display text-primary text-2xl font-bold transition-opacity hover:opacity-80"
 						aria-label="Go to top of page"
 					>
 						{t("Footer.appName")}
 					</button>
 
 					<div>
-						<p className="mb-3 font-medium text-sm">{t("Footer.followMe")}</p>
+						<p className="mb-3 text-sm font-medium">{t("Footer.followMe")}</p>
 						<a
 							href="https://www.instagram.com/faceartow"
 							target="_blank"
 							rel="noopener noreferrer"
 							aria-label={t("Footer.instagramAriaLabel")}
-							className="flex h-10 w-10 items-center justify-center rounded-2xl bg-primary/10 transition-colors hover:bg-primary/20"
+							className="bg-primary/10 hover:bg-primary/20 flex h-10 w-10 items-center justify-center rounded-2xl transition-colors"
 						>
 							<Instagram
-								className="h-5 w-5 fill-current text-primary"
+								className="text-primary h-5 w-5 fill-current"
 								aria-hidden="true"
 							/>
 						</a>
 					</div>
 				</div>
 
-				<div className="flex items-center justify-center border-border/50 border-t pt-8 text-center text-muted-foreground text-sm">
+				<div className="border-border/50 text-muted-foreground flex items-center justify-center border-t pt-8 text-center text-sm">
 					<p>
 						© {currentYear} · {t("Footer.rights")} ·{" "}
 						<Link
 							href="/terms-conditions"
-							className="transition-colors hover:text-primary"
+							className="hover:text-primary transition-colors"
 						>
 							{t("Navigation.termsConditions")}
 						</Link>{" "}
 						·{" "}
 						<Link
 							href="/accessibility"
-							className="transition-colors hover:text-primary"
+							className="hover:text-primary transition-colors"
 						>
 							{t("Navigation.accessibility")}
 						</Link>

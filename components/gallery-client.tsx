@@ -98,7 +98,7 @@ function GalleryItem({
 		<button
 			ref={ref}
 			type="button"
-			className="mb-4 block w-full cursor-pointer break-inside-avoid overflow-hidden rounded-2xl focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring focus-visible:ring-offset-2"
+			className="focus-visible:ring-ring mb-4 block w-full cursor-pointer break-inside-avoid overflow-hidden rounded-2xl focus-visible:ring-2 focus-visible:ring-offset-2 focus-visible:outline-none"
 			onClick={() => onOpen(index)}
 			aria-label={`${image.alt} — click to enlarge`}
 		>

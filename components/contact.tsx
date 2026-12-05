@@ -129,25 +129,25 @@ export function Contact() {
 	return (
 		<section
 			id="contact"
-			className="relative overflow-hidden bg-background py-6 sm:py-10 md:py-16 lg:py-24 xl:py-32"
+			className="bg-background relative overflow-hidden py-6 sm:py-10 md:py-16 lg:py-24 xl:py-32"
 		>
 			<div
-				className="pointer-events-none absolute right-0 bottom-0 h-125 w-125 animate-blob-morph rounded-full bg-primary/8 blur-3xl"
+				className="animate-blob-morph bg-primary/8 pointer-events-none absolute right-0 bottom-0 h-125 w-125 rounded-full blur-3xl"
 				aria-hidden="true"
 			/>
 
-			<div className="container relative z-10 mx-auto px-4">
+			<div className="relative z-10 container mx-auto px-4">
 				<div className="mx-auto mb-16 max-w-3xl text-center">
-					<h2 className="text-balance font-bold font-display text-4xl tracking-tight md:text-5xl lg:text-6xl">
+					<h2 className="font-display text-4xl font-bold tracking-tight text-balance md:text-5xl lg:text-6xl">
 						{t("contactForm.contactTitle")}
 					</h2>
-					<p className="mt-4 text-lg text-muted-foreground">
+					<p className="text-muted-foreground mt-4 text-lg">
 						{t("contactForm.contactSubtitle")}
 					</p>
 				</div>
 
 				<div className="mx-auto grid max-w-5xl gap-12 lg:grid-cols-[1fr_auto]">
-					<div className="rounded-3xl border border-border/50 bg-card/50 p-8 shadow-sm backdrop-blur-sm">
+					<div className="border-border/50 bg-card/50 rounded-3xl border p-8 shadow-sm backdrop-blur-sm">
 						<Form {...form}>
 							<form
 								onSubmit={form.handleSubmit(onSubmit)}
@@ -304,7 +304,7 @@ export function Contact() {
 
 								<Button
 									type="submit"
-									className="w-full cursor-pointer rounded-full py-6 font-semibold text-base shadow-lg shadow-primary/20 transition-all hover:shadow-primary/30 hover:shadow-xl"
+									className="shadow-primary/20 hover:shadow-primary/30 w-full cursor-pointer rounded-full py-6 text-base font-semibold shadow-lg transition-all hover:shadow-xl"
 									disabled={form.formState.isSubmitting}
 								>
 									{form.formState.isSubmitting && <Spinner />}
@@ -315,7 +315,7 @@ export function Contact() {
 					</div>
 
 					<div className="flex flex-col justify-center gap-6 lg:w-64">
-						<h3 className="font-display font-semibold text-xl">
+						<h3 className="font-display text-xl font-semibold">
 							{t("contactInfo.title")}
 						</h3>
 						<div className="space-y-5">
@@ -327,7 +327,7 @@ export function Contact() {
 										<detail.icon className="h-5 w-5" aria-hidden="true" />
 									</div>
 									<div>
-										<div className="mb-0.5 font-medium text-sm">
+										<div className="mb-0.5 text-sm font-medium">
 											{t(`contactInfo.${detail.key}`)}
 										</div>
 										{detail.href ? (

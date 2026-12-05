@@ -21,25 +21,25 @@ export function Hero() {
 	return (
 		<section
 			id="hero"
-			className="relative flex min-h-screen items-center overflow-hidden bg-muted/30 pt-20"
+			className="bg-muted/30 relative flex min-h-screen items-center overflow-hidden pt-20"
 		>
 			<div
-				className="pointer-events-none absolute top-48 right-48 h-37.5 w-37.5 scale-400 animate-blob-morph-once rounded-full bg-primary/15 blur-md"
+				className="animate-blob-morph-once bg-primary/15 pointer-events-none absolute top-48 right-48 h-37.5 w-37.5 scale-400 rounded-full blur-md"
 				aria-hidden="true"
 			/>
 			<div
-				className="pointer-events-none absolute bottom-60 left-48 h-25 w-25 scale-400 animate-blob-morph-once rounded-full bg-secondary/10 blur-md"
+				className="animate-blob-morph-once bg-secondary/10 pointer-events-none absolute bottom-60 left-48 h-25 w-25 scale-400 rounded-full blur-md"
 				style={{ animationDelay: "4s" }}
 				aria-hidden="true"
 			/>
 
-			<div className="container relative z-10 mx-auto px-4 py-16 md:py-24 lg:py-32 min-[375px]:px-6">
-				<div className="grid items-center gap-8 lg:grid-cols-[1.2fr_1fr] lg:gap-20 min-[375px]:gap-12">
+			<div className="relative z-10 container mx-auto px-4 py-16 min-[375px]:px-6 md:py-24 lg:py-32">
+				<div className="grid items-center gap-8 min-[375px]:gap-12 lg:grid-cols-[1.2fr_1fr] lg:gap-20">
 					<div className="order-2 flex flex-col items-start gap-6 lg:order-1">
 						<motion.div {...fadeUp(0)}>
-							<span className="inline-flex items-center gap-2 rounded-full border border-primary/30 bg-primary/10 px-4 py-1.5 font-medium text-primary text-sm">
+							<span className="border-primary/30 bg-primary/10 text-primary inline-flex items-center gap-2 rounded-full border px-4 py-1.5 text-sm font-medium">
 								<span
-									className="h-1.5 w-1.5 rounded-full bg-primary"
+									className="bg-primary h-1.5 w-1.5 rounded-full"
 									aria-hidden="true"
 								/>
 								{t("badge")}
@@ -48,12 +48,12 @@ export function Hero() {
 
 						<motion.h1
 							{...fadeUp(0.1)}
-							className="text-balance font-bold font-display text-4xl leading-[1.1] tracking-tight md:text-6xl lg:text-7xl min-[375px]:text-5xl"
+							className="font-display text-4xl leading-[1.1] font-bold tracking-tight text-balance min-[375px]:text-5xl md:text-6xl lg:text-7xl"
 						>
-							<span className="relative bg-linear-to-br from-primary via-primary to-secondary bg-clip-text text-transparent">
+							<span className="from-primary via-primary to-secondary relative bg-linear-to-br bg-clip-text text-transparent">
 								{t("heroTitle1")}
 								<svg
-									className="absolute -bottom-1 left-0 h-3 w-full text-primary/30"
+									className="text-primary/30 absolute -bottom-1 left-0 h-3 w-full"
 									viewBox="0 0 200 12"
 									fill="none"
 									preserveAspectRatio="none"
@@ -68,14 +68,14 @@ export function Hero() {
 								</svg>
 							</span>
 							<br />
-							<span className="relative top-4 text-foreground">
+							<span className="text-foreground relative top-4">
 								{t("heroTitle2")}
 							</span>
 						</motion.h1>
 
 						<motion.p
 							{...fadeUp(0.2)}
-							className="max-w-lg text-balance text-lg text-muted-foreground leading-relaxed md:text-xl"
+							className="text-muted-foreground max-w-lg text-lg leading-relaxed text-balance md:text-xl"
 						>
 							{t("heroSubtitle")}
 						</motion.p>
@@ -86,7 +86,7 @@ export function Hero() {
 						>
 							<Button
 								size="lg"
-								className="group rounded-full bg-primary px-8 py-6 font-semibold text-base text-primary-foreground shadow-lg shadow-primary/25 transition-all hover:bg-primary/90 hover:shadow-primary/30 hover:shadow-xl"
+								className="group bg-primary text-primary-foreground shadow-primary/25 hover:bg-primary/90 hover:shadow-primary/30 rounded-full px-8 py-6 text-base font-semibold shadow-lg transition-all hover:shadow-xl"
 								onClick={() => scrollToSection("contact", 80)}
 								aria-label={t("ctaBookAriaLabel")}
 							>
@@ -99,7 +99,7 @@ export function Hero() {
 							<Button
 								size="lg"
 								variant="ghost"
-								className="group rounded-full border border-border px-8 py-6 font-semibold text-base transition-all hover:border-primary/30 hover:bg-primary/5 hover:text-primary"
+								className="group border-border hover:border-primary/30 hover:bg-primary/5 hover:text-primary rounded-full border px-8 py-6 text-base font-semibold transition-all"
 								onClick={() => scrollToSection("gallery", 80)}
 								aria-label={t("ctaMyWorkAriaLabel")}
 							>
@@ -124,12 +124,12 @@ export function Hero() {
 					>
 						<div className="relative">
 							<div
-								className="pointer-events-none absolute -inset-6 animate-blob-morph bg-linear-to-br from-primary/20 via-secondary/15 to-accent/20 blur-sm"
+								className="animate-blob-morph from-primary/20 via-secondary/15 to-accent/20 pointer-events-none absolute -inset-6 bg-linear-to-br blur-sm"
 								style={{ animationDelay: "0.5s" }}
 								aria-hidden="true"
 							/>
 
-							<div className="relative aspect-square w-full max-w-85 animate-blob-morph overflow-hidden bg-muted shadow-2xl sm:max-w-105 lg:max-w-120">
+							<div className="animate-blob-morph bg-muted relative aspect-square w-full max-w-85 overflow-hidden shadow-2xl sm:max-w-105 lg:max-w-120">
 								{/* biome-ignore lint/performance/noImgElement: intentional */}
 								<img
 									src="/assets/face_art_ow_den_1200x1200.webp"
@@ -140,17 +140,17 @@ export function Hero() {
 							</div>
 
 							<div
-								className="absolute -top-4 -right-4 h-14 w-14 animate-gentle-sway rounded-full bg-accent/80 shadow-lg"
+								className="animate-gentle-sway bg-accent/80 absolute -top-4 -right-4 h-14 w-14 rounded-full shadow-lg"
 								style={{ animationDelay: "0s" }}
 								aria-hidden="true"
 							/>
 							<div
-								className="absolute -bottom-6 -left-6 h-10 w-10 animate-gentle-sway rounded-full bg-secondary/60 shadow-md"
+								className="animate-gentle-sway bg-secondary/60 absolute -bottom-6 -left-6 h-10 w-10 rounded-full shadow-md"
 								style={{ animationDelay: "2s" }}
 								aria-hidden="true"
 							/>
 							<div
-								className="absolute top-1/2 -right-8 h-6 w-6 animate-gentle-sway rounded-full bg-primary/50"
+								className="animate-gentle-sway bg-primary/50 absolute top-1/2 -right-8 h-6 w-6 rounded-full"
 								style={{ animationDelay: "1s" }}
 								aria-hidden="true"
 							/>
@@ -160,8 +160,8 @@ export function Hero() {
 			</div>
 
 			<div className="absolute bottom-8 left-1/2 -translate-x-1/2 animate-bounce">
-				<div className="flex h-10 w-6 items-start justify-center rounded-full border-2 border-foreground/20 p-2">
-					<div className="h-3 w-1.5 rounded-full bg-foreground/40" />
+				<div className="border-foreground/20 flex h-10 w-6 items-start justify-center rounded-full border-2 p-2">
+					<div className="bg-foreground/40 h-3 w-1.5 rounded-full" />
 				</div>
 			</div>
 		</section>

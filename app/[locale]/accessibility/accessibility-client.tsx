@@ -114,7 +114,7 @@ export function AccessibilityClient() {
 				<div className="fade-in-element mb-10 translate-y-4 opacity-0 transition-all duration-700">
 					<LocaleLink
 						href="/"
-						className="inline-flex items-center gap-1.5 rounded-full px-3 py-1.5 font-medium text-foreground/70 text-sm transition-colors hover:bg-primary/10 hover:text-primary"
+						className="text-foreground/70 hover:bg-primary/10 hover:text-primary inline-flex items-center gap-1.5 rounded-full px-3 py-1.5 text-sm font-medium transition-colors"
 					>
 						<ChevronLeft className="h-4 w-4" aria-hidden="true" />
 						{tNotFound("goHome")}
@@ -122,29 +122,29 @@ export function AccessibilityClient() {
 				</div>
 
 				<div className="mx-auto mb-16 max-w-3xl text-center">
-					<div className="fade-in-element mb-6 inline-flex translate-y-4 items-center gap-2 rounded-full border border-border/50 bg-card/80 px-4 py-2 opacity-0 shadow-lg backdrop-blur-sm transition-all duration-700">
-						<Shield className="h-4 w-4 text-primary" aria-hidden="true" />
-						<span className="font-medium text-foreground text-sm">
+					<div className="fade-in-element border-border/50 bg-card/80 mb-6 inline-flex translate-y-4 items-center gap-2 rounded-full border px-4 py-2 opacity-0 shadow-lg backdrop-blur-sm transition-all duration-700">
+						<Shield className="text-primary h-4 w-4" aria-hidden="true" />
+						<span className="text-foreground text-sm font-medium">
 							{t("badge")}
 						</span>
 					</div>
 
-					<h1 className="fade-in-element mb-6 translate-y-4 text-balance font-bold font-display text-4xl tracking-tight opacity-0 transition-all delay-100 duration-700 md:text-5xl lg:text-6xl">
+					<h1 className="fade-in-element font-display mb-6 translate-y-4 text-4xl font-bold tracking-tight text-balance opacity-0 transition-all delay-100 duration-700 md:text-5xl lg:text-6xl">
 						{t("title")}
 					</h1>
 
-					<p className="fade-in-element mx-auto max-w-2xl translate-y-4 text-balance text-muted-foreground text-xl opacity-0 transition-all delay-200 duration-700 md:text-2xl">
+					<p className="fade-in-element text-muted-foreground mx-auto max-w-2xl translate-y-4 text-xl text-balance opacity-0 transition-all delay-200 duration-700 md:text-2xl">
 						{t("subtitle")}
 					</p>
 				</div>
 
 				<div className="mx-auto max-w-5xl space-y-8">
-					<div className="fade-in-element translate-y-4 rounded-3xl bg-linear-to-br from-primary/8 via-primary/4 to-transparent p-8 opacity-0 transition-all delay-300 duration-700">
+					<div className="fade-in-element from-primary/8 via-primary/4 translate-y-4 rounded-3xl bg-linear-to-br to-transparent p-8 opacity-0 transition-all delay-300 duration-700">
 						<div className="mb-4 flex items-center gap-3">
-							<div className="flex h-10 w-10 items-center justify-center rounded-2xl bg-primary/15">
-								<Shield className="h-5 w-5 text-primary" aria-hidden="true" />
+							<div className="bg-primary/15 flex h-10 w-10 items-center justify-center rounded-2xl">
+								<Shield className="text-primary h-5 w-5" aria-hidden="true" />
 							</div>
-							<h2 className="font-display font-semibold text-xl">
+							<h2 className="font-display text-xl font-semibold">
 								{t("commitment.title")}
 							</h2>
 						</div>
@@ -153,26 +153,26 @@ export function AccessibilityClient() {
 						</p>
 					</div>
 
-					<div className="fade-in-element translate-y-4 rounded-3xl bg-linear-to-br from-secondary/8 via-secondary/4 to-transparent p-8 opacity-0 transition-all delay-400 duration-700">
+					<div className="fade-in-element from-secondary/8 via-secondary/4 translate-y-4 rounded-3xl bg-linear-to-br to-transparent p-8 opacity-0 transition-all delay-400 duration-700">
 						<div className="mb-4 flex items-center gap-3">
-							<div className="flex h-10 w-10 items-center justify-center rounded-2xl bg-secondary/15">
+							<div className="bg-secondary/15 flex h-10 w-10 items-center justify-center rounded-2xl">
 								<CheckCircle
-									className="h-5 w-5 text-secondary"
+									className="text-secondary h-5 w-5"
 									aria-hidden="true"
 								/>
 							</div>
-							<h2 className="font-display font-semibold text-xl">
+							<h2 className="font-display text-xl font-semibold">
 								{t("standards.title")}
 							</h2>
 						</div>
-						<p className="mb-4 text-muted-foreground leading-relaxed">
+						<p className="text-muted-foreground mb-4 leading-relaxed">
 							{t("standards.description")}
 						</p>
 						<ul className="space-y-2">
 							{accessibilityStandardsItems.map((item) => (
 								<li key={item} className="flex items-center gap-2">
 									<CheckCircle
-										className="h-4 w-4 shrink-0 text-primary"
+										className="text-primary h-4 w-4 shrink-0"
 										aria-hidden="true"
 									/>
 									<span className="text-muted-foreground">
@@ -183,16 +183,16 @@ export function AccessibilityClient() {
 						</ul>
 					</div>
 
-					<div className="fade-in-element translate-y-4 rounded-3xl bg-linear-to-br from-accent/8 via-accent/4 to-transparent p-8 opacity-0 transition-all delay-500 duration-700">
+					<div className="fade-in-element from-accent/8 via-accent/4 translate-y-4 rounded-3xl bg-linear-to-br to-transparent p-8 opacity-0 transition-all delay-500 duration-700">
 						<div className="mb-6 flex items-center gap-3">
-							<div className="flex h-10 w-10 items-center justify-center rounded-2xl bg-accent/15">
-								<Mail className="h-5 w-5 text-accent" aria-hidden="true" />
+							<div className="bg-accent/15 flex h-10 w-10 items-center justify-center rounded-2xl">
+								<Mail className="text-accent h-5 w-5" aria-hidden="true" />
 							</div>
 							<div>
-								<h2 className="font-display font-semibold text-xl">
+								<h2 className="font-display text-xl font-semibold">
 									{t("feedback.title")}
 								</h2>
-								<p className="mt-1 text-muted-foreground text-sm leading-relaxed">
+								<p className="text-muted-foreground mt-1 text-sm leading-relaxed">
 									{t("feedback.description")}
 								</p>
 							</div>
@@ -250,7 +250,7 @@ export function AccessibilityClient() {
 											<FormControl>
 												<select
 													{...field}
-													className="h-12 w-full rounded-xl border border-input bg-background px-3 py-2 text-foreground text-sm shadow-xs ring-offset-background transition-colors focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring focus-visible:ring-offset-2 disabled:cursor-not-allowed disabled:opacity-50"
+													className="border-input bg-background text-foreground ring-offset-background focus-visible:ring-ring h-12 w-full rounded-xl border px-3 py-2 text-sm shadow-xs transition-colors focus-visible:ring-2 focus-visible:ring-offset-2 focus-visible:outline-none disabled:cursor-not-allowed disabled:opacity-50"
 													aria-required="true"
 												>
 													<option value="" disabled>
@@ -341,7 +341,7 @@ export function AccessibilityClient() {
 
 								<Button
 									type="submit"
-									className="w-full cursor-pointer rounded-full py-6 font-semibold text-base shadow-lg shadow-primary/20 transition-all hover:shadow-primary/30 hover:shadow-xl"
+									className="shadow-primary/20 hover:shadow-primary/30 w-full cursor-pointer rounded-full py-6 text-base font-semibold shadow-lg transition-all hover:shadow-xl"
 									disabled={form.formState.isSubmitting}
 								>
 									{form.formState.isSubmitting && <Spinner />}

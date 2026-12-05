@@ -27,7 +27,7 @@ function GalleryInner({
 				<div className="mx-auto mb-16 max-w-3xl space-y-4 text-center">
 					<h2
 						id="gallery-title"
-						className="text-balance font-bold font-display text-4xl tracking-tight md:text-5xl lg:text-6xl"
+						className="font-display text-4xl font-bold tracking-tight text-balance md:text-5xl lg:text-6xl"
 					>
 						{t("title")}
 					</h2>

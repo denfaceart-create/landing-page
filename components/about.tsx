@@ -21,27 +21,27 @@ export function About() {
 		>
 			<div className="container mx-auto px-4">
 				<div className="mx-auto mb-16 max-w-3xl text-center">
-					<h2 className="fade-in-element translate-y-4 text-balance font-bold font-display text-4xl tracking-tight opacity-0 transition-all duration-700 md:text-5xl lg:text-6xl">
+					<h2 className="fade-in-element font-display translate-y-4 text-4xl font-bold tracking-tight text-balance opacity-0 transition-all duration-700 md:text-5xl lg:text-6xl">
 						{t("title")}
 					</h2>
-					<p className="fade-in-element mt-4 translate-y-4 text-balance text-lg text-muted-foreground opacity-0 transition-all delay-100 duration-700 md:text-xl">
+					<p className="fade-in-element text-muted-foreground mt-4 translate-y-4 text-lg text-balance opacity-0 transition-all delay-100 duration-700 md:text-xl">
 						{t("subtitle")}
 					</p>
 				</div>
 
 				<div className="fade-in-element mx-auto mb-16 max-w-3xl translate-y-4 text-center opacity-0 transition-all delay-200 duration-700">
-					<p className="text-lg text-muted-foreground leading-relaxed">
+					<p className="text-muted-foreground text-lg leading-relaxed">
 						{t("introduction")}
 					</p>
 				</div>
 
 				<div className="mx-auto mb-16 grid max-w-5xl gap-8 lg:grid-cols-2">
-					<div className="fade-in-element translate-y-4 rounded-3xl bg-linear-to-br from-primary/8 via-primary/4 to-transparent p-8 opacity-0 transition-all delay-300 duration-700">
+					<div className="fade-in-element from-primary/8 via-primary/4 translate-y-4 rounded-3xl bg-linear-to-br to-transparent p-8 opacity-0 transition-all delay-300 duration-700">
 						<div className="mb-4 flex items-center gap-3">
-							<div className="flex h-10 w-10 items-center justify-center rounded-2xl bg-primary/15">
-								<Heart className="h-5 w-5 text-primary" aria-hidden="true" />
+							<div className="bg-primary/15 flex h-10 w-10 items-center justify-center rounded-2xl">
+								<Heart className="text-primary h-5 w-5" aria-hidden="true" />
 							</div>
-							<h3 className="font-display font-semibold text-xl">
+							<h3 className="font-display text-xl font-semibold">
 								{t("story.title")}
 							</h3>
 						</div>
@@ -50,12 +50,12 @@ export function About() {
 						</p>
 					</div>
 
-					<div className="fade-in-element translate-y-4 rounded-3xl bg-linear-to-br from-secondary/8 via-secondary/4 to-transparent p-8 opacity-0 transition-all delay-400 duration-700">
+					<div className="fade-in-element from-secondary/8 via-secondary/4 translate-y-4 rounded-3xl bg-linear-to-br to-transparent p-8 opacity-0 transition-all delay-400 duration-700">
 						<div className="mb-4 flex items-center gap-3">
-							<div className="flex h-10 w-10 items-center justify-center rounded-2xl bg-secondary/15">
-								<Star className="h-5 w-5 text-secondary" aria-hidden="true" />
+							<div className="bg-secondary/15 flex h-10 w-10 items-center justify-center rounded-2xl">
+								<Star className="text-secondary h-5 w-5" aria-hidden="true" />
 							</div>
-							<h3 className="font-display font-semibold text-xl">
+							<h3 className="font-display text-xl font-semibold">
 								{t("experience.title")}
 							</h3>
 						</div>
@@ -66,14 +66,14 @@ export function About() {
 				</div>
 
 				<div className="fade-in-element mx-auto mb-16 max-w-5xl translate-y-4 opacity-0 transition-all delay-500 duration-700">
-					<h3 className="mb-8 text-center font-display font-semibold text-2xl">
+					<h3 className="font-display mb-8 text-center text-2xl font-semibold">
 						{t("services.title")}
 					</h3>
 					<ul className="flex list-none flex-wrap justify-center gap-3">
 						{services.map((service, index) => (
 							<li
 								key={index}
-								className="rounded-full border border-primary/20 bg-primary/8 px-5 py-2.5 font-medium text-foreground text-sm transition-colors hover:border-primary/40 hover:bg-primary/15"
+								className="border-primary/20 bg-primary/8 text-foreground hover:border-primary/40 hover:bg-primary/15 rounded-full border px-5 py-2.5 text-sm font-medium transition-colors"
 							>
 								{service}
 							</li>
@@ -81,12 +81,12 @@ export function About() {
 					</ul>
 				</div>
 
-				<div className="fade-in-element mx-auto max-w-5xl translate-y-4 rounded-3xl bg-linear-to-br from-accent/8 via-accent/4 to-transparent p-8 opacity-0 transition-all delay-600 duration-700">
+				<div className="fade-in-element from-accent/8 via-accent/4 mx-auto max-w-5xl translate-y-4 rounded-3xl bg-linear-to-br to-transparent p-8 opacity-0 transition-all delay-600 duration-700">
 					<div className="mb-4 flex items-center gap-3">
-						<div className="flex h-10 w-10 items-center justify-center rounded-2xl bg-accent/15">
-							<Shield className="h-5 w-5 text-accent" aria-hidden="true" />
+						<div className="bg-accent/15 flex h-10 w-10 items-center justify-center rounded-2xl">
+							<Shield className="text-accent h-5 w-5" aria-hidden="true" />
 						</div>
-						<h3 className="font-display font-semibold text-xl">
+						<h3 className="font-display text-xl font-semibold">
 							{t("commitment.title")}
 						</h3>
 					</div>
