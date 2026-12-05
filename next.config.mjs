@@ -2,6 +2,11 @@ import createNextIntlPlugin from "next-intl/plugin"
 
 /** @type {import('next').NextConfig} */
 const nextConfig = {
+	agentRules: false,
+	experimental: {
+		agentFeedback: false,
+		agentUpgrade: false,
+	},
 	images: {
 		// Using standard Next.js image optimization
 		formats: ["image/avif", "image/webp"],
