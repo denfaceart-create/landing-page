@@ -20,6 +20,7 @@
 	},
 	"Navigation": {
 		"skipToContent": "Zum Hauptinhalt springen",
+		"goToTop": "Zum Siiteafang",
 		"mainNavigationAriaLabel": "Hauptnavigation",
 		"mobileNavigationAriaLabel": "Mobile Navigation",
 		"home": "Startsiite",

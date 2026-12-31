@@ -18,6 +18,7 @@
 	},
 	"Navigation": {
 		"skipToContent": "Skip to main content",
+		"goToTop": "Go to top of page",
 		"mainNavigationAriaLabel": "Main navigation",
 		"mobileNavigationAriaLabel": "Mobile navigation",
 		"home": "Home",

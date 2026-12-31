@@ -95,9 +95,9 @@ export const Navbar = ({ className }: { className?: string }) => {
 					type="button"
 					onClick={() => handleNavClick("hero")}
 					className="font-display text-primary text-lg font-bold tracking-tight transition-opacity hover:opacity-80"
-					aria-label="Go to top"
 				>
 					Face Art OW
+					<span className="sr-only"> - {t("Navigation.goToTop")}</span>
 				</button>
 
 				<ul className="hidden items-center gap-1 md:flex">
