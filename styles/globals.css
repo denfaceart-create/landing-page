@@ -216,17 +216,21 @@
 	will-change: transform;
 }
 
+/* Runs once: animating border-radius repaints on the main thread every frame
+   (even offscreen), which delays interactions for as long as it runs. */
 .animate-blob-morph {
-	animation: blob-morph 8s ease-in-out infinite;
-	will-change: border-radius;
-	contain: layout style paint;
-}
-
-.animate-blob-morph-once {
 	animation: blob-morph 8s ease-in-out forwards;
 	will-change: border-radius;
 	contain: layout style paint;
 }
+
+@media (prefers-reduced-motion: reduce) {
+	.animate-blob-morph {
+		animation: none;
+		border-radius: 60% 40% 30% 70% / 60% 30% 70% 40%;
+	}
+}
+
 .fade-in-element {
 	transition:
 		opacity 0.7s ease-out,

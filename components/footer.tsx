@@ -33,9 +33,9 @@ export function Footer() {
 						type="button"
 						onClick={() => scrollToSection("hero", NAV_OFFSET)}
 						className="font-display text-primary text-2xl font-bold transition-opacity hover:opacity-80"
-						aria-label="Go to top of page"
 					>
 						{t("Footer.appName")}
+						<span className="sr-only"> - {t("Navigation.goToTop")}</span>
 					</button>
 
 					<div>

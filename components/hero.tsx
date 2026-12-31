@@ -29,11 +29,11 @@ export function Hero() {
 			className="bg-muted/30 relative flex min-h-screen items-center overflow-hidden pt-20"
 		>
 			<div
-				className="animate-blob-morph-once bg-primary/15 pointer-events-none absolute top-48 right-48 h-37.5 w-37.5 scale-400 rounded-full blur-md"
+				className="animate-blob-morph bg-primary/15 pointer-events-none absolute top-48 right-48 h-37.5 w-37.5 scale-400 rounded-full blur-md"
 				aria-hidden="true"
 			/>
 			<div
-				className="animate-blob-morph-once bg-secondary/10 pointer-events-none absolute bottom-60 left-48 h-25 w-25 scale-400 rounded-full blur-md"
+				className="animate-blob-morph bg-secondary/10 pointer-events-none absolute bottom-60 left-48 h-25 w-25 scale-400 rounded-full blur-md"
 				style={{ animationDelay: "4s" }}
 				aria-hidden="true"
 			/>

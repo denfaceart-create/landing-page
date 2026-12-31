@@ -6,9 +6,13 @@ export function cn(...inputs: ClassValue[]) {
 }
 
 /**
- * Smoothly scrolls to a section by ID, with fallback for cross-browser compatibility
+ * Scrolls to a section by ID, with fallback for cross-browser compatibility.
  */
-export function scrollToSection(sectionId: string, offset: number = 0) {
+export function scrollToSection(
+	sectionId: string,
+	offset: number = 0,
+	behavior: ScrollBehavior = "smooth",
+) {
 	const element = document.getElementById(sectionId)
 	if (!element) return
 
@@ -20,7 +24,7 @@ export function scrollToSection(sectionId: string, offset: number = 0) {
 	if ("scrollBehavior" in document.documentElement.style) {
 		window.scrollTo({
 			top: offsetPosition,
-			behavior: "smooth",
+			behavior,
 		})
 	} else {
 		// Fallback for older browsers

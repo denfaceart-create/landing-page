@@ -68,6 +68,7 @@ export function FAQ() {
 	return (
 		<section
 			id="faq"
+			tabIndex={-1}
 			ref={contentRef}
 			className="bg-muted/30 py-6 sm:py-10 md:py-16 lg:py-24 xl:py-32"
 		>

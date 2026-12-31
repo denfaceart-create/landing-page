@@ -20,6 +20,7 @@
 	},
 	"Navigation": {
 		"skipToContent": "Zum Hauptinhalt springen",
+		"goToTop": "Zum Siiteafang",
 		"mainNavigationAriaLabel": "Hauptnavigation",
 		"mobileNavigationAriaLabel": "Mobile Navigation",
 		"home": "Startsiite",
@@ -209,7 +210,9 @@
 	"components": {
 		"phone-input": {
 			"placeholder": "Ländersuche...",
-			"notFound": "Kein Land gefunden."
+			"notFound": "Kein Land gefunden.",
+			"selectCountry": "Land für Telefonnummer auswählen",
+			"selectedCountry": "Land für Telefonnummer auswählen: {country}"
 		}
 	},
 	"AccessibilityPage": {
