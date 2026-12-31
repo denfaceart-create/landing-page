@@ -212,7 +212,7 @@ export const Navbar = ({ className }: { className?: string }) => {
 							animate={{ opacity: 1, x: 0 }}
 							exit={{ opacity: 0, x: "-100%" }}
 							transition={{ duration: 0.3 }}
-							className="bg-background/95 fixed inset-y-0 left-0 z-20 w-72 shadow-xl backdrop-blur-md motion-reduce:!transform-none md:hidden"
+							className="bg-background/95 fixed inset-y-0 left-0 z-20 w-72 shadow-xl backdrop-blur-md motion-reduce:transform-none! md:hidden"
 						>
 							<div className="flex h-full flex-col p-6 pt-24">
 								<nav aria-label={t("Navigation.mobileNavigationAriaLabel")}>
