@@ -1,6 +1,7 @@
 import { CheckIcon, ChevronsUpDown } from "lucide-react"
 import { useTranslations } from "next-intl"
 import * as React from "react"
+import { useMemo } from "react"
 import * as RPNInput from "react-phone-number-input"
 import flags from "react-phone-number-input/flags"
 import { Button } from "@/components/ui/button"
@@ -89,6 +90,14 @@ const CountrySelect = ({
 	const [searchValue, setSearchValue] = React.useState("")
 	const [isOpen, setIsOpen] = React.useState(false)
 	const t = useTranslations("components.phone-input")
+	const selectedCountryName = useMemo(
+		() =>
+			selectedCountry
+				? countryList.find((country) => country.value === selectedCountry)
+						?.label
+				: undefined,
+		[selectedCountry, countryList],
+	)
 	return (
 		<Popover
 			open={isOpen}
@@ -102,6 +111,11 @@ const CountrySelect = ({
 				<Button
 					type="button"
 					variant="outline"
+					aria-label={
+						selectedCountryName
+							? t("selectedCountry", { country: selectedCountryName })
+							: t("selectCountry")
+					}
 					className="flex cursor-pointer gap-1 rounded-s-lg rounded-e-none border-r-0 px-3 focus:z-10"
 					disabled={disabled}
 				>

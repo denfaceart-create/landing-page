@@ -211,7 +211,9 @@
 	"components": {
 		"phone-input": {
 			"placeholder": "Search country...",
-			"notFound": "No country found."
+			"notFound": "No country found.",
+			"selectCountry": "Select phone number country",
+			"selectedCountry": "Select phone number country: {country}"
 		}
 	},
 	"AccessibilityPage": {
