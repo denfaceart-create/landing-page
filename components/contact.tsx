@@ -138,6 +138,7 @@ export function Contact() {
 	return (
 		<section
 			id="contact"
+			tabIndex={-1}
 			className="bg-background relative overflow-hidden py-6 sm:py-10 md:py-16 lg:py-24 xl:py-32"
 		>
 			<div

@@ -1,9 +1,9 @@
 "use client"
 import { Languages, Menu, Moon, Sun, X } from "lucide-react"
-import { AnimatePresence, motion } from "motion/react"
+import { AnimatePresence, MotionConfig, motion } from "motion/react"
 import { useTranslations } from "next-intl"
 import { useTheme } from "next-themes"
-import { useState } from "react"
+import { useRef, useState } from "react"
 import {
 	DropdownMenu,
 	DropdownMenuContent,
@@ -39,6 +39,8 @@ export const Navbar = ({ className }: { className?: string }) => {
 	const t = useTranslations()
 
 	const [mobileMenuOpen, setMobileMenuOpen] = useState(false)
+	const mobileMenuRef = useRef<HTMLDivElement>(null)
+	const mobileMenuButtonRef = useRef<HTMLButtonElement>(null)
 
 	const { onSelectChange, isPending, currentLocale } = useLocaleSwitch()
 
@@ -52,9 +54,25 @@ export const Navbar = ({ className }: { className?: string }) => {
 	const sectionIds = ["hero", ...navItems.map((i) => i.sectionId)]
 	const activeSection = useActiveSection(sectionIds, NAV_OFFSET)
 
-	const handleNavClick = (sectionId: string) => {
-		scrollToSection(sectionId, NAV_OFFSET)
+	const closeMobileMenu = () => {
+		if (mobileMenuRef.current?.contains(document.activeElement)) {
+			mobileMenuButtonRef.current?.focus({ preventScroll: true })
+		}
 		setMobileMenuOpen(false)
+	}
+
+	const handleNavClick = (sectionId: string, fromMobileMenu = false) => {
+		if (fromMobileMenu) {
+			document.getElementById(sectionId)?.focus({ preventScroll: true })
+		}
+		scrollToSection(
+			sectionId,
+			NAV_OFFSET,
+			window.matchMedia("(prefers-reduced-motion: reduce)").matches
+				? "instant"
+				: "smooth",
+		)
+		closeMobileMenu()
 	}
 
 	return (
@@ -100,15 +118,17 @@ export const Navbar = ({ className }: { className?: string }) => {
 								>
 									{item.label}
 									{isActive && (
-										<motion.span
-											layoutId="nav-active-indicator"
-											className="bg-primary absolute inset-x-2 -bottom-0.5 h-0.5 rounded-full"
-											transition={{
-												type: "spring",
-												stiffness: 380,
-												damping: 30,
-											}}
-										/>
+										<MotionConfig reducedMotion="user">
+											<motion.span
+												layoutId="nav-active-indicator"
+												className="bg-primary absolute inset-x-2 -bottom-0.5 h-0.5 rounded-full"
+												transition={{
+													type: "spring",
+													stiffness: 380,
+													damping: 30,
+												}}
+											/>
+										</MotionConfig>
 									)}
 								</button>
 							</li>
@@ -166,8 +186,11 @@ export const Navbar = ({ className }: { className?: string }) => {
 
 					<button
 						type="button"
+						ref={mobileMenuButtonRef}
 						className="text-foreground/70 hover:bg-primary/10 hover:text-primary flex h-9 w-9 cursor-pointer items-center justify-center rounded-full transition-colors md:hidden"
-						onClick={() => setMobileMenuOpen(!mobileMenuOpen)}
+						onClick={() =>
+							mobileMenuOpen ? closeMobileMenu() : setMobileMenuOpen(true)
+						}
 						aria-label="Toggle menu"
 						aria-expanded={mobileMenuOpen}
 					>
@@ -180,69 +203,72 @@ export const Navbar = ({ className }: { className?: string }) => {
 				</div>
 			</nav>
 
-			<AnimatePresence>
-				{mobileMenuOpen && (
-					<motion.div
-						initial={{ opacity: 0, x: "-100%" }}
-						animate={{ opacity: 1, x: 0 }}
-						exit={{ opacity: 0, x: "-100%" }}
-						transition={{ duration: 0.3 }}
-						className="bg-background/95 fixed inset-y-0 left-0 z-20 w-72 shadow-xl backdrop-blur-md md:hidden"
-					>
-						<div className="flex h-full flex-col p-6 pt-24">
-							<nav aria-label={t("Navigation.mobileNavigationAriaLabel")}>
-								<ul className="space-y-2">
-									{navItems.map((item) => {
-										const isActive = activeSection === item.sectionId
-										return (
-											<li key={item.sectionId}>
-												<button
-													type="button"
-													onClick={() => handleNavClick(item.sectionId)}
-													aria-current={isActive ? "true" : undefined}
-													className={cn(
-														"block w-full rounded-xl px-4 py-3 text-left text-lg font-medium transition-colors",
-														isActive
-															? "bg-primary/10 text-primary"
-															: "hover:bg-primary/10 hover:text-primary",
-													)}
-												>
-													{item.label}
-												</button>
-											</li>
-										)
-									})}
-								</ul>
-							</nav>
-
-							<div className="border-border/50 mt-6 border-t pt-6">
-								<nav>
+			<MotionConfig reducedMotion="user">
+				<AnimatePresence>
+					{mobileMenuOpen && (
+						<motion.div
+							ref={mobileMenuRef}
+							initial={{ opacity: 0, x: "-100%" }}
+							animate={{ opacity: 1, x: 0 }}
+							exit={{ opacity: 0, x: "-100%" }}
+							transition={{ duration: 0.3 }}
+							className="bg-background/95 fixed inset-y-0 left-0 z-20 w-72 shadow-xl backdrop-blur-md motion-reduce:!transform-none md:hidden"
+						>
+							<div className="flex h-full flex-col p-6 pt-24">
+								<nav aria-label={t("Navigation.mobileNavigationAriaLabel")}>
 									<ul className="space-y-2">
-										<li>
-											<Link
-												href="/terms-conditions"
-												className="hover:bg-primary/10 hover:text-primary block rounded-xl px-4 py-3 transition-colors"
-												onClick={() => setMobileMenuOpen(false)}
-											>
-												{t("Navigation.termsConditions")}
-											</Link>
-										</li>
-										<li>
-											<Link
-												href="/accessibility"
-												className="hover:bg-primary/10 hover:text-primary block rounded-xl px-4 py-3 transition-colors"
-												onClick={() => setMobileMenuOpen(false)}
-											>
-												{t("Navigation.accessibility")}
-											</Link>
-										</li>
+										{navItems.map((item) => {
+											const isActive = activeSection === item.sectionId
+											return (
+												<li key={item.sectionId}>
+													<button
+														type="button"
+														onClick={() => handleNavClick(item.sectionId, true)}
+														aria-current={isActive ? "true" : undefined}
+														className={cn(
+															"block w-full rounded-xl px-4 py-3 text-left text-lg font-medium transition-colors",
+															isActive
+																? "bg-primary/10 text-primary"
+																: "hover:bg-primary/10 hover:text-primary",
+														)}
+													>
+														{item.label}
+													</button>
+												</li>
+											)
+										})}
 									</ul>
 								</nav>
+
+								<div className="border-border/50 mt-6 border-t pt-6">
+									<nav>
+										<ul className="space-y-2">
+											<li>
+												<Link
+													href="/terms-conditions"
+													className="hover:bg-primary/10 hover:text-primary block rounded-xl px-4 py-3 transition-colors"
+													onClick={closeMobileMenu}
+												>
+													{t("Navigation.termsConditions")}
+												</Link>
+											</li>
+											<li>
+												<Link
+													href="/accessibility"
+													className="hover:bg-primary/10 hover:text-primary block rounded-xl px-4 py-3 transition-colors"
+													onClick={closeMobileMenu}
+												>
+													{t("Navigation.accessibility")}
+												</Link>
+											</li>
+										</ul>
+									</nav>
+								</div>
 							</div>
-						</div>
-					</motion.div>
-				)}
-			</AnimatePresence>
+						</motion.div>
+					)}
+				</AnimatePresence>
+			</MotionConfig>
 
 			<AnimatePresence>
 				{mobileMenuOpen && (
@@ -252,7 +278,7 @@ export const Navbar = ({ className }: { className?: string }) => {
 						exit={{ opacity: 0 }}
 						transition={{ duration: 0.3 }}
 						className="fixed inset-0 z-15 bg-black/50 md:hidden"
-						onClick={() => setMobileMenuOpen(false)}
+						onClick={closeMobileMenu}
 						aria-hidden="true"
 					/>
 				)}
